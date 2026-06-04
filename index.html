@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ChatBot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/styles.css">
+   <script src="js/script.js" defer></script>
+</head>
+<body>
+<section class="chatbot" aria-label="Asistente virtual de chat">
+  
+  <header class="chat-header">
+    <div class="bot-avatar" aria-hidden="true">👽</div>
+    <div class="bot-info">
+      <h2>Chat</h2>
+      <span class="bot-status">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="sr-only">Estado:</span> en línea
+      </span>
+    </div>
+  </header>
+
+  <section class="chat-messages" id="chatMessages" aria-label="Historial de mensajes" role="log" aria-live="polite">
+    </section>
+
+  <nav class="hints" id="hints" aria-label="Sugerencias de preguntas">
+    </nav>
+
+  <form class="chat-input-area" action="#" onsubmit="event.preventDefault();">
+    <input
+      type="text"
+      id="userInput"
+      placeholder="Escribe un mensaje…"
+      autocomplete="off"
+      aria-label="Escribir mensaje"
+    />
+    <button id="sendBtn" type="submit" title="Enviar mensaje">
+      <span class="sr-only">Enviar</span>
+    </button>
+  </form>
+
+</section>
+
+</body>
+</html>
